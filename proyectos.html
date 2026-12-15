@@ -6,7 +6,7 @@
   <meta name="description" content="Casos de desarrollo de Claudia Manrique: Atlas, Investigación San Martín, Moodle SVJ y Livi@se.">
   <title>Casos de proyecto | Claudia Manrique</title>
   <link rel="stylesheet" href="styles.css?v=4">
-  <link rel="stylesheet" href="proyectos.css">
+  <link rel="stylesheet" href="proyectos.css?v=3">
   <script src="demo-investigacion.js" defer></script>
 </head>
 <body>
@@ -35,8 +35,16 @@
     </section>
 
     <section class="project-story" id="investigacion" aria-labelledby="research-title">
-      <div class="story-heading"><p class="eyebrow">02 · Fundación Universitaria San Martín</p><h2 id="research-title">Investigación San Martín</h2><p>Desarrollo frontend para módulos de investigación, extensión e indicadores. El demo muestra un flujo de consulta y seguimiento, no una copia del sistema institucional.</p><div class="tag-list"><span>Angular · Proyecto original</span><span>Integración de APIs</span><span>Tablero de indicadores</span></div></div>
-      <div class="research-demo" data-research-demo>
+      <div class="story-heading"><p class="eyebrow">02 · Fundación Universitaria San Martín</p><h2 id="research-title">Investigación San Martín</h2><p>Desarrollo frontend para módulos de investigación, extensión e indicadores. El video muestra el entorno de pruebas; el demo interactivo recrea un flujo de consulta con datos ficticios.</p><div class="tag-list"><span>Angular · Proyecto original</span><span>Integración de APIs</span><span>Tablero de indicadores</span></div></div>
+      <div class="research-media">
+        <figure class="project-video">
+          <video controls playsinline preload="none" poster="assets/projects/investigacion-san-martin.webp" aria-label="Video del recorrido por el módulo Investigación San Martín">
+            <source src="assets/projects/investigacion-san-martin.mp4" type="video/mp4">
+            <a href="assets/projects/investigacion-san-martin.mp4">Abrir el video</a>
+          </video>
+          <figcaption><strong>Recorrido del entorno de pruebas · 32 segundos</strong><br>Panel del investigador, convocatorias, filtros y formulario de registro. Las capturas no muestran los datos de los registros ni de la sesión. <a href="assets/projects/investigacion-san-martin.mp4">Abrir video MP4 ↗</a></figcaption>
+        </figure>
+        <div class="research-demo" data-research-demo>
         <div class="dashboard-head"><div><p class="demo-label">Demo interactivo · Datos ficticios</p><h3>Tablero de investigación</h3></div><button type="button" data-reset>Limpiar filtros</button></div>
         <div class="demo-filters">
           <label>Buscar proyecto <input type="search" data-search placeholder="Ej. analítica"></label>
@@ -47,7 +55,8 @@
         <div class="demo-table-wrap"><table class="demo-table"><caption>Proyectos de ejemplo · Abre una ficha para ver el detalle</caption><thead><tr><th scope="col">Proyecto</th><th scope="col">Línea</th><th scope="col">Estado</th></tr></thead><tbody data-rows></tbody></table></div>
         <p data-empty hidden>No hay proyectos que coincidan con los filtros.</p>
         <section class="demo-detail" data-detail aria-live="polite" aria-label="Ficha de proyecto">Selecciona un proyecto para consultar su ficha.</section>
-        <noscript>Activa JavaScript para utilizar este demo interactivo.</noscript>
+          <noscript>Activa JavaScript para utilizar este demo interactivo.</noscript>
+        </div>
       </div>
     </section>
 

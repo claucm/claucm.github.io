@@ -32,7 +32,7 @@
 .story-heading h2 { font-size:clamp(1.9rem,4vw,3.35rem); margin:0 0 .75rem; }
 .story-heading .eyebrow,.projects-intro .eyebrow { color:#176c79; }
 .research-demo,.project-video { margin:0; border:1px solid var(--line); background:var(--white); padding:clamp(14px,3vw,28px); border-radius:20px; min-width:0; }
-.atlas-media { display:grid; gap:14px; min-width:0; }
+.atlas-media,.research-media { display:grid; gap:14px; min-width:0; }
 .atlas-media img { width:100%; height:auto; border-radius:11px; }
 .dashboard-head h3 { font-size:clamp(1.25rem,3vw,1.8rem); margin-bottom:.55rem; }
 .demo-label { margin:0 0 .45rem; font-size:.78rem; }
