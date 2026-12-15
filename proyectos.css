@@ -19,6 +19,9 @@
 .showcase-copy p,.story-heading > p:not(.eyebrow) { color:var(--muted); }
 .project-link { color:#274ba3; font-weight:800; }
 .showcase-copy .project-link { margin-top:auto; }
+.atlas-inline { width:100%; margin:0 0 12px; padding:10px 12px; border-radius:10px; background:#edf3fd; }
+.atlas-inline summary { cursor:pointer; color:#274ba3; font-weight:800; }
+.atlas-inline video { display:block; width:100%; aspect-ratio:16/9; margin-top:10px; border-radius:8px; background:#101b3b; }
 .showcase-shell { width:var(--container); margin-inline:auto; }
 .projects-top { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding-block:20px; border-bottom:1px solid var(--line); }
 .projects-top nav { display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; font-weight:700; }
