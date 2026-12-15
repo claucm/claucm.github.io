@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Casos de desarrollo de Claudia Manrique: Atlas, Investigación San Martín, Moodle SVJ y Livi@se.">
+  <title>Casos de proyecto | Claudia Manrique</title>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="proyectos.css">
+  <script src="demo-investigacion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="projects-top showcase-shell">
+    <a class="brand" href="index.html#proyectos"><span class="brand-mark">CM</span> Volver al portafolio</a>
+    <nav aria-label="Casos de proyecto"><a href="#atlas">Atlas</a><a href="#investigacion">Investigación</a><a href="#moodle">Moodle</a><a href="#liviase">Livi@se</a></nav>
+  </header>
+  <main class="showcase-shell" id="contenido">
+    <div class="projects-intro"><p class="eyebrow">Portafolio · Casos de proyecto</p><h1>Explora los proyectos</h1><p>Interfaces web, herramientas académicas y una aplicación móvil, con vistas de cada solución.</p></div>
+
+    <section class="project-story" id="atlas" aria-labelledby="atlas-title">
+      <div class="story-heading"><p class="eyebrow">01 · Recurso académico</p><h2 id="atlas-title">Proyecto Atlas</h2><p>Atlas histológico realizado en WordPress, HTML y JavaScript. La interfaz organiza contenidos visuales en fichas que se pueden consultar por categoría.</p><div class="tag-list"><span>WordPress</span><span>HTML</span><span>JavaScript</span></div></div>
+      <div class="atlas-preview">
+        <p class="demo-label">Vista recreada · No es una captura del sitio original</p>
+        <h3>Explora el atlas</h3>
+        <p>Selecciona una ficha para ver cómo se organiza la consulta.</p>
+        <div class="atlas-catalog">
+          <details open><summary>Tejido epitelial</summary><p>Ficha de consulta: características, clasificación y observaciones.</p></details>
+          <details><summary>Tejido conectivo</summary><p>Ficha de consulta: componentes, organización y variantes.</p></details>
+          <details><summary>Tejido muscular</summary><p>Ficha de consulta: tipos de tejido y rasgos distintivos.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-story" id="investigacion" aria-labelledby="research-title">
+      <div class="story-heading"><p class="eyebrow">02 · Fundación Universitaria San Martín</p><h2 id="research-title">Investigación San Martín</h2><p>Desarrollo frontend para módulos de investigación, extensión e indicadores. El demo muestra un flujo de consulta y seguimiento, no una copia del sistema institucional.</p><div class="tag-list"><span>Angular · Proyecto original</span><span>Integración de APIs</span><span>Tablero de indicadores</span></div></div>
+      <div class="research-demo" data-research-demo>
+        <div class="dashboard-head"><div><p class="demo-label">Demo interactivo · Datos ficticios</p><h3>Tablero de investigación</h3></div><button type="button" data-reset>Limpiar filtros</button></div>
+        <div class="demo-filters">
+          <label>Buscar proyecto <input type="search" data-search placeholder="Ej. analítica"></label>
+          <label>Línea <select data-line><option value="">Todas</option><option>Tecnología</option><option>Educación</option><option>Desarrollo territorial</option></select></label>
+          <label>Estado <select data-state><option value="">Todos</option><option>En ejecución</option><option>En revisión</option><option>Finalizado</option></select></label>
+        </div>
+        <dl class="demo-metrics" aria-live="polite"><div><dt>Proyectos visibles</dt><dd data-count>6</dd></div><div><dt>En ejecución</dt><dd data-active>3</dd></div><div><dt>Finalizados</dt><dd data-done>2</dd></div></dl>
+        <div class="demo-table-wrap"><table class="demo-table"><caption>Proyectos de ejemplo · Abre una ficha para ver el detalle</caption><thead><tr><th scope="col">Proyecto</th><th scope="col">Línea</th><th scope="col">Estado</th></tr></thead><tbody data-rows></tbody></table></div>
+        <p data-empty hidden>No hay proyectos que coincidan con los filtros.</p>
+        <section class="demo-detail" data-detail aria-live="polite" aria-label="Ficha de proyecto">Selecciona un proyecto para consultar su ficha.</section>
+        <noscript>Activa JavaScript para utilizar este demo interactivo.</noscript>
+      </div>
+    </section>
+
+    <section class="project-story" id="moodle" aria-labelledby="moodle-title">
+      <div class="story-heading"><p class="eyebrow">03 · Educación digital</p><h2 id="moodle-title">Aula virtual · Plantilla SVJ</h2><p>Plantilla de curso en Moodle con portada, secciones de aprendizaje, recursos agrupados y una estructura que el docente puede organizar sin escribir código.</p><div class="tag-list"><span>Moodle</span><span>Plantilla de curso</span><span>Diseño educativo</span></div></div>
+      <figure class="project-video">
+        <video controls playsinline preload="none" poster="assets/projects/moodle-svj.webp" aria-label="Demo en video de la plantilla SVJ">
+          <source src="assets/projects/moodle-svj.mp4" type="video/mp4">
+        </video>
+        <figcaption>Recorrido de 54 segundos por la portada, la organización de recursos y la vista docente. <a href="assets/projects/moodle-svj.mp4">Abrir video MP4 ↗</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="project-story" id="liviase" aria-labelledby="liviase-title">
+      <div class="story-heading"><p class="eyebrow">04 · App Android</p><h2 id="liviase-title">Livi@se</h2><p>Aplicación de la Fundación Universitaria San Martín para acompañar a microemprendedores con formación, registro de micronegocios y comunicación con docentes.</p><div class="tag-list"><span>Android</span><span>Flutter</span><span>Firebase</span></div><a class="button button-primary store-link" href="https://play.google.com/store/apps/details?id=co.edu.sanmartin.liviase" target="_blank" rel="noopener noreferrer">Ver en Google Play ↗</a></div>
+      <div class="app-shots" aria-label="Capturas oficiales de Google Play">
+        <figure><img src="assets/projects/liviase-1.webp" width="166" height="296" alt="Bienvenida a Livi@se" loading="lazy"><figcaption>Bienvenida</figcaption></figure>
+        <figure><img src="assets/projects/liviase-2.webp" width="166" height="296" alt="Presentación del canal de orientación a microempresarios" loading="lazy"><figcaption>Orientación</figcaption></figure>
+        <figure><img src="assets/projects/liviase-3.webp" width="166" height="296" alt="Pantalla inicial con acceso a micronegocios" loading="lazy"><figcaption>Inicio</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer class="showcase-shell projects-footer"><a class="project-link" href="index.html#proyectos">← Volver al portafolio de Claudia Manrique</a></footer>
+</body>
+</html>
